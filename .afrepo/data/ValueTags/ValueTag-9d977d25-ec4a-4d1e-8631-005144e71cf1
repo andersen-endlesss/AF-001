@@ -1,0 +1,9 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-9d977d25-ec4a-4d1e-8631-005144e71cf1",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Click","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":null,"isActive":false}},
+"ToolName":"Click",
+"AuthorName":"",
+"dataVersion":16,
+"AFValueKind":{"Version":1,"Kind":"image"}
+}

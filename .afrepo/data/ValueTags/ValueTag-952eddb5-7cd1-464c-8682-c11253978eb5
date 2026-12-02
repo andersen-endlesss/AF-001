@@ -1,0 +1,9 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-952eddb5-7cd1-464c-8682-c11253978eb5",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Damage","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":null,"isActive":false}},
+"ToolName":"Damage",
+"AuthorName":"",
+"dataVersion":16,
+"AFValueLimits":{"Version":1,"Min":"0"}
+}

@@ -1,0 +1,9 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-34f3ea05-f426-49b4-8113-4064f42eb3e5",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Damage Type","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":"Physical","isActive":true}},
+"ToolName":"Damage Type",
+"AuthorName":"",
+"dataVersion":16,
+"AFChoices":{"Version":1,"Mode":"one","Options":["Physical","Magical"],"AllowNone":false,"Renamed":{"Option 1":"Physical","Melee":"Physical","Option 2":"Magical"}}
+}

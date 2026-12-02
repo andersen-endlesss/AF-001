@@ -1,0 +1,8 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-c6ac700d-541d-42e3-883a-b726642b199f",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Spent","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":null,"isActive":false}},
+"ToolName":"Spent",
+"AuthorName":"",
+"dataVersion":16
+}

@@ -1,0 +1,13 @@
+{
+"$type":"EndlessAdv.AuthDatas.LogicBlockData, Assembly-CSharp",
+"ParentSceneID":"ConEvent-d99f7a69-ecc4-445c-844a-22bd1f4110a6",
+"ParentGroupID":"ConEvent-d99f7a69-ecc4-445c-844a-22bd1f4110a6",
+"NodePlacementParents":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":["Conversation"]},
+"NodePlacements":{"$type":"System.Collections.Generic.List`1[[SerializableVector2, Assembly-CSharp]], mscorlib","$values":[{"$type":"SerializableVector2, Assembly-CSharp","x":640.0,"y":-50.0}]},
+"TextLogic":{"$type":"System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[EndlessAdv.AuthDatas.TextLogicData, Assembly-CSharp]], mscorlib"},
+"ID":"LogBlock-9c9f1fa8-a0df-4200-bb7f-6bdfbf805f3c",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Logic block (1)","isActive":false},"EAOBJLogicContextAsignComponentData":{"customContext":999,"isActive":false},"EAOBJGenericLogicComponentData":{"editorLabel":"Logic To Trigger","IsEnabled":true,"LogicList":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.ActionData, Assembly-CSharp]], mscorlib","$values":[]},"isActive":false,"AllActionsList":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.ActionData, Assembly-CSharp]], mscorlib","$values":[]}},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAOBJWeightedSettingComponentData":{"data":{"$type":"EndlessAdv.AuthDatas.WeightedNavigationData, Assembly-CSharp","Enabled":false,"Label":"","LabelID":"","Category":"","Prerequisites":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.ConditionStatement, Assembly-CSharp]], mscorlib","$values":[]},"Logic":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.ActionData, Assembly-CSharp]], mscorlib","$values":[]},"DebuggingEnabled":false,"OnlyTriggerOnce":false,"ID":"-77ed02ba-6091-4c43-a0ea-5dabb1385836","componentDatas":{"EAOBJNameComponentData":{"objName":null,"isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},"ToolName":"","AuthorName":"","dataVersion":16},"isActive":false}},
+"ToolName":"Logic block (1)",
+"AuthorName":"",
+"dataVersion":16
+}

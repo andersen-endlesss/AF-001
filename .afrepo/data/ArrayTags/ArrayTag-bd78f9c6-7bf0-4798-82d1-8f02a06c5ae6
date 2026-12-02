@@ -1,0 +1,12 @@
+{
+"$type":"EndlessAdv.AuthDatas.ArrayTagData, Assembly-CSharp",
+"ElementData":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.TagData, Assembly-CSharp]], mscorlib","$values":[]},
+"HasFixedSize":false,
+"FixedSize":1,
+"ID":"ArrayTag-bd78f9c6-7bf0-4798-82d1-8f02a06c5ae6",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Known Abilities","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false}},
+"ToolName":"Known Abilities",
+"AuthorName":"",
+"dataVersion":16,
+"AFListHolds":{"Version":1,"Kinds":["Ability"]}
+}

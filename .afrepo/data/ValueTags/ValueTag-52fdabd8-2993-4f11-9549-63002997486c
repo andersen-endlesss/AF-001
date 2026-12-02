@@ -1,0 +1,8 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-52fdabd8-2993-4f11-9549-63002997486c",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Speed","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":"3","isActive":true}},
+"ToolName":"Speed",
+"AuthorName":"",
+"dataVersion":16
+}

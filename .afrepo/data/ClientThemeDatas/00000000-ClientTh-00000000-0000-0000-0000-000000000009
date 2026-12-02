@@ -1,0 +1,8 @@
+{
+"$type":"EndlessAdv.AuthDatas.IsometricSceneClientThemeItemData, Assembly-CSharp",
+"ID":"00000000-ClientTh-00000000-0000-0000-0000-000000000009",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"IsometricScene","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAOBJPlaymodeIsometricLocationMarkerThemeComponentData":{"disabledImgPath":null,"hoverImgPath":null,"pressedEmptyTileImgPath":null,"pressedInteractableImgPath":null,"InvalidColor":{"$type":"SerializableColor, Assembly-CSharp","R":0.2,"G":0.2,"B":0.2,"A":0.5},"hoverColor":{"$type":"SerializableColor, Assembly-CSharp","R":0.1,"G":0.8,"B":0.1,"A":0.5},"pressedEmptyTileColor":{"$type":"SerializableColor, Assembly-CSharp","R":0.2,"G":1.0,"B":0.2,"A":1.0},"pressedInteractableColor":{"$type":"SerializableColor, Assembly-CSharp","R":0.05,"G":0.4,"B":1.0,"A":1.0},"isActive":false},"EAOBJPlaymodeIsometricCursorsThemeComponentData":{"invalidTargetHoverImgPath":null,"validTargetHoverImgPath":null,"validTargetClickImgPath":null,"isActive":false},"EAObjFloodColorComponentData":{"floodMainColor":{"$type":"SerializableColor, Assembly-CSharp","R":0.5,"G":0.0,"B":0.0,"A":0.5},"floodBorderColor":{"$type":"SerializableColor, Assembly-CSharp","R":0.0,"G":0.0,"B":0.0,"A":0.0},"imagePath":null,"isActive":false}},
+"ToolName":"IsometricScene",
+"AuthorName":"",
+"dataVersion":16
+}

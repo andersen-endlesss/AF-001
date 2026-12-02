@@ -1,0 +1,9 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-4a5a1c4c-f397-472a-83a7-7d8763fc4503",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Spent Look","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":null,"isActive":false}},
+"ToolName":"Spent Look",
+"AuthorName":"",
+"dataVersion":16,
+"AFValueKind":{"Version":1,"Kind":"image"}
+}

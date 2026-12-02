@@ -1,0 +1,15 @@
+{
+"Format":"AFLocation",
+"Version":1,
+"ID":"Location-c0e93df9-8f8c-421b-9f79-793e873a9abd",
+"ToolName":"New Location (2)",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"New Location (2)","isActive":false},"EAOBJDescriptionComponentData":{"description":"","isActive":false},"EAOBJInitialTagsComponentData":{"initialTagsDatas":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.StartingTagData, Assembly-CSharp]], mscorlib","$values":[]},"isActive":false}},
+"Thumbnail":"40a0cfb6-05b2-4161-962d-b5a9627a342c",
+"Tiles":{"----Tile-28fcd839-de43-4e41-a338-e893b278a4ec":[{"Cell":[-1,0,0]}]},
+"Props":[],
+"Lights":[],
+"BackgroundDecals":[],
+"OverlayDecals":[],
+"PaintOverDecals":[],
+"NamedZones":{}
+}

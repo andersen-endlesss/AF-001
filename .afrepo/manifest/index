@@ -1,0 +1,20 @@
+{
+"$type":"System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[NewContentManager+ManifestEntry, Assembly-CSharp]], mscorlib",
+"Default_AdventureAssetsManifest":"@manifest/Default_AdventureAssetsManifest",
+"Default_LocationsManifest":"@manifest/Default_LocationsManifest",
+"Default_IsoSceneThumbnailsManifest":"@manifest/Default_IsoSceneThumbnailsManifest",
+"83903f02-df88-4e92-97c1-b0a8e64ac43f":"@manifest/83903f02-df88-4e92-97c1-b0a8e64ac43f",
+"29cceeff-35bb-41e5-bbb7-b61d92ced9c7":"@manifest/29cceeff-35bb-41e5-bbb7-b61d92ced9c7",
+"19e3ab0b-ab5d-44a1-9b16-b63584f82d33":"@manifest/19e3ab0b-ab5d-44a1-9b16-b63584f82d33",
+"ea18bb53-cfc3-4cdb-8dbe-76c582bf0e5e":"@manifest/ea18bb53-cfc3-4cdb-8dbe-76c582bf0e5e",
+"db457636-0e87-45d7-8428-2e95da5604ee":"@manifest/db457636-0e87-45d7-8428-2e95da5604ee",
+"d7d52614-f4dc-4279-9528-3811a99b9941":"@manifest/d7d52614-f4dc-4279-9528-3811a99b9941",
+"db351ff4-ee0e-412d-a78a-f0b727904d98":"@manifest/db351ff4-ee0e-412d-a78a-f0b727904d98",
+"fe3501be-79f5-4560-887a-4fe890ec30c6":"@manifest/fe3501be-79f5-4560-887a-4fe890ec30c6",
+"cb2ade70-95f5-4e8b-a8a5-fa2637d88151":"@manifest/cb2ade70-95f5-4e8b-a8a5-fa2637d88151",
+"65c1a97a-a356-48bd-894e-e3ee87f85295":"@manifest/65c1a97a-a356-48bd-894e-e3ee87f85295",
+"7db3481b-d7a9-4d7a-a36a-864ba33aa579":"@manifest/7db3481b-d7a9-4d7a-a36a-864ba33aa579",
+"f4f4d73a-d1c2-4939-99ca-edea8b8d19d9":"@manifest/f4f4d73a-d1c2-4939-99ca-edea8b8d19d9",
+"1cdb92df-70a1-43fa-87ee-d04ff1c4a73c":"@manifest/1cdb92df-70a1-43fa-87ee-d04ff1c4a73c",
+"c77e193b-4c14-41f1-a271-52dd958c8faa":"@manifest/c77e193b-4c14-41f1-a271-52dd958c8faa"
+}

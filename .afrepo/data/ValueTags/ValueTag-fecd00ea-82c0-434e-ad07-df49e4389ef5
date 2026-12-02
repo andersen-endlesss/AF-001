@@ -1,0 +1,9 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-fecd00ea-82c0-434e-ad07-df49e4389ef5",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Weapon","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":"Sword","isActive":true}},
+"ToolName":"Weapon",
+"AuthorName":"",
+"dataVersion":16,
+"AFChoices":{"Version":1,"Mode":"one","Options":["Sword","Club","Dagger","Pistol","Rifle","Shotgun"],"AllowNone":false,"Renamed":{"Option 1":"Sword","Swo":"Sword","Option 2":"Club","Option 3":"Dagger","Option 4":"Pistol","Option 5":"Rifle","Option 6":"Shotgun"}}
+}

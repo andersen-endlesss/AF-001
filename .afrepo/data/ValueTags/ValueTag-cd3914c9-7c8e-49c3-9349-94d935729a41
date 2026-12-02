@@ -1,0 +1,9 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-cd3914c9-7c8e-49c3-9349-94d935729a41",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Damage/Heal","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":"Damage","isActive":true}},
+"ToolName":"Damage/Heal",
+"AuthorName":"",
+"dataVersion":16,
+"AFChoices":{"Version":1,"Mode":"one","Options":["Damage","Heal"],"AllowNone":false,"Renamed":{"Option 1":"Damage","Option 2":"Heal"}}
+}

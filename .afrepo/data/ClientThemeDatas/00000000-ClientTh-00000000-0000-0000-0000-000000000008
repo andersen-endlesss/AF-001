@@ -1,0 +1,8 @@
+{
+"$type":"EndlessAdv.AuthDatas.CharacterStyleFilterClientThemeItemData, Assembly-CSharp",
+"ID":"00000000-ClientTh-00000000-0000-0000-0000-000000000008",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"CharacterStyleFilter","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAOBJCharacterStyleFilterComponentData":{"styleType":0,"opacity":1.0,"shadingRange":1.0,"shadingRotation":0.0,"isActive":false},"EAOBJCharacterOutlineStyleComponentData":{"ColorOutline":{"$type":"SerializableColor, Assembly-CSharp","R":0.0,"G":0.0,"B":0.0,"A":1.0},"Width":0.18,"isActive":false}},
+"ToolName":"CharacterStyleFilter",
+"AuthorName":"",
+"dataVersion":16
+}

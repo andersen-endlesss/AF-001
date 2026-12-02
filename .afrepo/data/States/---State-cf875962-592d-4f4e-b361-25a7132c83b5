@@ -1,0 +1,8 @@
+{
+"$type":"EndlessAdv.AuthDatas.StateData, Assembly-CSharp",
+"ID":"---State-cf875962-592d-4f4e-b361-25a7132c83b5",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"New State","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},
+"ToolName":"New State",
+"AuthorName":"",
+"dataVersion":16
+}

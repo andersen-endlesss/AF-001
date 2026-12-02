@@ -1,0 +1,9 @@
+{
+"$type":"EndlessAdv.AuthDatas.FilterData, Assembly-CSharp",
+"TextLogics":{"$type":"System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[EndlessAdv.AuthDatas.TextLogicData, Assembly-CSharp]], mscorlib"},
+"ID":"--filter-27c78ba3-aa3d-48aa-8fa3-e28bd2ad8169",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Is the caster","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAOBJDatalistLogicConditionFilterComponentData":{"conditions":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.ConditionStatement, Assembly-CSharp]], mscorlib","$values":[{"$type":"EndlessAdv.ConditionStatement, Assembly-CSharp","Comparison":3,"Conjunction":1,"logicStatementDataVersion":4,"TargetRow":{"$type":"EndlessAdv.LogicRow, Assembly-CSharp","LogicItems":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.LogicItem, Assembly-CSharp]], mscorlib","$values":[{"$type":"EndlessAdv.TargetLogicItem, Assembly-CSharp","Target":2391},{"$type":"EndlessAdv.PropertyLogicItem, Assembly-CSharp","Property":111,"ID":null}]}},"ParameterRows":{"$type":"EndlessAdv.LogicRow[], Assembly-CSharp","$values":[{"$type":"EndlessAdv.LogicRow, Assembly-CSharp","LogicItems":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.LogicItem, Assembly-CSharp]], mscorlib","$values":[{"$type":"EndlessAdv.TargetLogicItem, Assembly-CSharp","Target":212},{"$type":"EndlessAdv.PropertyLogicItem, Assembly-CSharp","Property":111,"ID":null}]}}]},"isEnabled":true,"PassCondition":0,"OnLabelChanged":null}]},"filterType":0,"isActive":false}},
+"ToolName":"Is the caster",
+"AuthorName":"",
+"dataVersion":16
+}

@@ -1,0 +1,11 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-40bd08b7-0c5c-4e30-82fc-f82bc23a323d",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Cooldown","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":"0","isActive":true}},
+"ToolName":"Cooldown",
+"AuthorName":"",
+"dataVersion":16,
+"AFCombatStatus":{"Version":1,"On":false,"Starts":[],"Ends":"zero","Countdown":true,"SkipsTurns":false,"Untargetable":false,"CountsOut":false,"Map":"block","Dim":true},
+"AFValueLimits":{"Version":1,"Max":"1","Min":"0"},
+"AFCountsDown":true
+}

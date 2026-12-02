@@ -1,0 +1,10 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-7cc990a3-d3b6-4af4-8c46-0f5028ca997b",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Armor","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":"0","isActive":true}},
+"ToolName":"Armor",
+"AuthorName":"",
+"dataVersion":16,
+"AFCombatStatus":{"Version":1,"On":false,"Starts":[],"Ends":"logic","Countdown":false,"SkipsTurns":false,"Untargetable":false,"CountsOut":false,"Map":"block"},
+"AFValueLimits":{"Version":1,"Min":"0"}
+}

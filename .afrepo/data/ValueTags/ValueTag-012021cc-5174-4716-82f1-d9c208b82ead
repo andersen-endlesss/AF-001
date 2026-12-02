@@ -1,0 +1,9 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-012021cc-5174-4716-82f1-d9c208b82ead",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"AP","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":"3","isActive":true}},
+"ToolName":"AP",
+"AuthorName":"",
+"dataVersion":16,
+"AFValueLimits":{"Version":1,"Max":"3","Min":"0","Start":"max"}
+}

@@ -1,0 +1,11 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-dae9351e-89ed-4ebd-8dc4-847438d1eacb",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Cursed","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":"1","isActive":true}},
+"ToolName":"Cursed",
+"AuthorName":"",
+"dataVersion":16,
+"AFCombatStatus":{"Version":1,"On":true,"Starts":[],"Ends":"zero","Countdown":true,"SkipsTurns":false,"Untargetable":false,"CountsOut":false,"Map":"block","Dim":true,"Color":"#a26aff","Looks":[{"Kind":"tint","For":"character","Color":"#8700ff","Amount":10},{"Kind":"vfx","For":"character","Vfx":"VFX-6a7b00f1-49d0-4e2d-9126-e4bd00db1b37","Anchor":""}]},
+"AFValueLimits":{"Version":1,"Max":"1"},
+"AFFloatStatus":{"Gained":"FloatStyle-7f38c61d-980e-4015-ac4b-e2016feb4e58","Lost":"","Words":""}
+}
