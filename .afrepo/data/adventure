@@ -77,7 +77,8 @@
 }},
 "CharacterStates":{"$type":"EndlessAdv.AuthDatas.AuthoringDataList`1[[EndlessAdv.AuthDatas.CharacterStateData, Assembly-CSharp]], Assembly-CSharp","DataVersion":1,"dataDictionary":{
 "$type":"System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[EndlessAdv.AuthDatas.CharacterStateData, Assembly-CSharp]], mscorlib",
-"00000000-CharStDt-00000000-0000-0000-0000-000000000000":"@data/CharacterStates/00000000-CharStDt-00000000-0000-0000-0000-000000000000"
+"00000000-CharStDt-00000000-0000-0000-0000-000000000000":"@data/CharacterStates/00000000-CharStDt-00000000-0000-0000-0000-000000000000",
+"CharStDt-83a419cb-0a90-4a76-83ab-f2b943c7a7e3":"@data/CharacterStates/CharStDt-83a419cb-0a90-4a76-83ab-f2b943c7a7e3"
 }},
 "CharacterImageTypes":{"$type":"EndlessAdv.AuthDatas.AuthoringDataList`1[[CharacterImageTypeDefinitionData, Assembly-CSharp]], Assembly-CSharp","DataVersion":1,"dataDictionary":{
 "$type":"System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[CharacterImageTypeDefinitionData, Assembly-CSharp]], mscorlib",
@@ -304,7 +305,7 @@
 "CurrentClientThemingGlobalSettingsContentPackID":"",
 "CurrentCombatSettingsContentPackID":"",
 "MarkedAsNewItem":false,
-"SavedBuildNumber":1003220261201,
+"SavedBuildNumber":1003420261202,
 "CurrentKeyBindingsContentPackID":"",
 "AFCombatRulesets":{"Default":"CmbtRule-fc12cd5d-c741-4fa5-b6cc-0d97cddc89df","Rulesets":[
 {"$type":"AFCombatRulesetData","ID":"CmbtRule-fc12cd5d-c741-4fa5-b6cc-0d97cddc89df","ToolName":"Classic Tactics","TextLogics":{"$type":"System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[EndlessAdv.AuthDatas.TextLogicData, Assembly-CSharp]], mscorlib"},"componentDatas":{"EAOBJCombatFixedInitPositionComponentData":{"behaviourType":0,"isActive":false}},"StartLogic":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.ActionData, Assembly-CSharp]], mscorlib","$values":[
